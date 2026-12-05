@@ -1,0 +1,37 @@
+{
+ "source": "WBS-CUSTOM / Metal Shop catalogue",
+ "parts": [
+  {
+   "part": "AMX9A-BOTTOM",
+   "name": "AMX9A Bottom Panel",
+   "catalogue": "AMX9A BOTTOM PANEL",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "AMX9A"
+  },
+  {
+   "part": "AMX9A-FRONT",
+   "name": "AMX9A Front Panel",
+   "catalogue": "AMX9A FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "AMX9A"
+  },
+  {
+   "part": "AMX9A-REAR",
+   "name": "AMX9A Rear Panel",
+   "catalogue": "AMX9A REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "AMX9A"
+  },
+  {
+   "part": "AMX9A-TOP",
+   "name": "AMX9A Top Panel",
+   "catalogue": "AMX9A TOP PANEL",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "AMX9A"
+  }
+ ]
+}
