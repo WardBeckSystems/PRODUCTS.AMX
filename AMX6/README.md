@@ -23,6 +23,12 @@ tags: ["product", "metering", "2010s"]
 | All years found | [2015\|48](https://wardbecksystems.github.io/WBSps.ca/PAGES/Year-2015.html) |
 | Folder | [Products/METERING/AMX6](../Products/METERING/AMX6/) |
 
+<!-- listings: Filtered Growth -->
+
+**For sale:** [4 listings seen for sale, pictures at full size](LISTINGS/README.md)
+
+<!-- /listings -->
+
 ## Front panel
 
 <svg class="wbs-panel solo" data-m="AMX6" data-n="Audio Monitor System" data-cat="METERING" role="img" aria-label="AMX6 front panel"></svg>
