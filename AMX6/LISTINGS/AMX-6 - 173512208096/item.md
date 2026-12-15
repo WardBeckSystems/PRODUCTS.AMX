@@ -59,10 +59,10 @@ Auctions style sales are final, but we guarantee against DOA if you contact us w
 About Us
 Thank you for visiting our auction. For over 17 years Dans Bake Sale has been selling good quality new & used merchandise to customers all over the world. We pride ourselves in providing great merchandise, low prices, and excellent service. Our  items are always shipped correctly so that they arrive in good condition. We are creative type techies and musicians who test and use most of the items we sell. We use eco-friendly packaging and re-use  shipping boxes and packing materials whenever possible. We care about the Environment. By refurbishing older equipment and reusing technology, we can help reduce the amount of natural resources used to manufacture new products and also help reduce the amount of harmful pollutants produced by e-waste processes. When equipment can no longer be refurbished, we make sure that this equipment is safely recycled.A portion of the sale of each item goes toward non-profit organizations who help others who are in need of food, shelter, and clothing.  Please remember to check the box to follow our Ebay store as we are adding new items every day. Dan's Bake Sale also buys new, used audio & video equipment. So if you have anything for sale, please feel free to reach out to us and let us know what you have!
 
-![AMX-6 - Audio Meter System with 6 Inputs and 2 Speakers - 173512208096 - 01.jpg](<AMX-6 - Audio Meter System with 6 Inputs and 2 Speakers - 173512208096 - 01.jpg>)
-![AMX-6 - Audio Meter System with 6 Inputs and 2 Speakers - 173512208096 - 02.jpg](<AMX-6 - Audio Meter System with 6 Inputs and 2 Speakers - 173512208096 - 02.jpg>)
-![AMX-6 - Audio Meter System with 6 Inputs and 2 Speakers - 173512208096 - 03.jpg](<AMX-6 - Audio Meter System with 6 Inputs and 2 Speakers - 173512208096 - 03.jpg>)
-![AMX-6 - Audio Meter System with 6 Inputs and 2 Speakers - 173512208096 - 04.jpg](<AMX-6 - Audio Meter System with 6 Inputs and 2 Speakers - 173512208096 - 04.jpg>)
-![AMX-6 - Audio Meter System with 6 Inputs and 2 Speakers - 173512208096 - 05.jpg](<AMX-6 - Audio Meter System with 6 Inputs and 2 Speakers - 173512208096 - 05.jpg>)
-![AMX-6 - Audio Meter System with 6 Inputs and 2 Speakers - 173512208096 - 06.jpg](<AMX-6 - Audio Meter System with 6 Inputs and 2 Speakers - 173512208096 - 06.jpg>)
-![AMX-6 - Audio Meter System with 6 Inputs and 2 Speakers - 173512208096 - 07.jpg](<AMX-6 - Audio Meter System with 6 Inputs and 2 Speakers - 173512208096 - 07.jpg>)
+![AMX-6 - Audio Meter System with 6 Inputs and 2 Speakers - 173512208096 - 01.jpg](<173512208096 - 01.jpg>)
+![AMX-6 - Audio Meter System with 6 Inputs and 2 Speakers - 173512208096 - 02.jpg](<173512208096 - 02.jpg>)
+![AMX-6 - Audio Meter System with 6 Inputs and 2 Speakers - 173512208096 - 03.jpg](<173512208096 - 03.jpg>)
+![AMX-6 - Audio Meter System with 6 Inputs and 2 Speakers - 173512208096 - 04.jpg](<173512208096 - 04.jpg>)
+![AMX-6 - Audio Meter System with 6 Inputs and 2 Speakers - 173512208096 - 05.jpg](<173512208096 - 05.jpg>)
+![AMX-6 - Audio Meter System with 6 Inputs and 2 Speakers - 173512208096 - 06.jpg](<173512208096 - 06.jpg>)
+![AMX-6 - Audio Meter System with 6 Inputs and 2 Speakers - 173512208096 - 07.jpg](<173512208096 - 07.jpg>)
